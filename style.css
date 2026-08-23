@@ -1,0 +1,371 @@
+:root{
+      --ark:#58585e81;
+      --dark:#000000;
+      --much:#deeba8;
+}
+html{
+      scroll-behavior: smooth;
+      scroll-padding: 150px;
+}
+*{
+      box-sizing: border-box;
+}
+.main{
+margin-top: 144px;
+}
+.body_ato{
+  margin: 0%;
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a {
+      text-decoration: none;
+}
+.laist{
+      display: flex;
+      justify-content: space-between;
+      gap: 49px;
+}
+.ab{
+      position: fixed;
+      width: 100%;
+      z-index: 99;
+      top: 0;
+      background-color: white;
+}
+.best{
+      max-width: 3000px;
+}
+.normal{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-inline-start: 30px;
+      margin-inline-end: 30px;
+      padding-top: 30px;
+}
+ul {
+      list-style: none;
+}
+.simp{
+      font-weight: 100px;
+      font-size:x-large;
+}
+.csa{
+      transition: 0.5s;
+}
+.csa:hover{
+      color: #473f1a8f;
+      border-style:groove;
+      border-radius: 20px;
+
+}
+.ya{
+      color:var(--ark);
+      transition:0.5s;
+}
+.ya:hover{
+      color: var(--dark);
+      border-bottom: 2px outset var(--much);
+      padding-bottom: 8px;
+}
+.lesgo{
+      margin-right: 5px;
+}
+.csb{
+      border: 2px outset;
+      color: var(--dark);
+      border-radius:15px;
+      transition: 0,1s;
+}
+.csb:hover{
+   border-style:inset;
+   color: #000000;
+   opacity: 90%;
+   }
+.hero{
+      margin-top: 50px;
+      height: 600px;
+      padding-top: 100px;
+      padding-inline-start: 20px;
+      padding-inline-end: 30px;
+}
+.parag1{
+        font-family: "Agbalumo", system-ui;
+        font-weight:100;
+        font-style: normal;
+      padding-inline: 50px 50px;
+      font-size: 40px;
+      line-height: 30px;
+}
+.parag2{
+      padding-top: 20px;
+      line-height: 20px;
+      font-family: "Boldonse", system-ui;
+      font-size: 20px;
+      font-weight: 400;
+      font-style: normal;
+      padding-inline: 50px 50px;
+      font-weight: 800;
+      font-size: 50px}
+.ugu{
+      font-family: "Vast Shadow", serif;
+      font-weight: 400;
+      font-style: normal;
+      max-width: 33%;
+      padding-top: 20px;
+      line-height: 30px;
+      padding-inline: 50px 50px;
+      font-weight: 500;
+      font-size: 20px;
+}
+.soni4{
+      size: 140%;
+      object-fit: cover;
+      position: absolute;
+      top: 200px;
+      right: 50px;
+}
+.my-btn {
+      margin-top: 50px;
+margin-left: 300px;
+  background-color: #3b82f6;        /* цвет фона */
+  color: #ffffff;                   /* цвет текста */
+  padding: 12px 24px;               /* внутренние отступы (делают кнопку крупнее) */
+  border: none;  
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: x-large;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "GRAD" 0,
+    "ROND" 0;                  /* убираем рамку браузера */
+  border-radius: 6px;               /* скругление углов */
+  cursor: pointer;                  /* курсор-рука при наведении */
+  transition: background-color 0.2s;
+}
+.my-btn:hover {
+  background-color: #2563eb;        /* цвет при наведении */
+}
+.hero_abs{
+      padding-top: 220px;
+      height: 700px;
+}
+.div_hero{
+      height: 500px;
+      border: 5px outset;
+      border-radius: 500px;
+      border-color: #9dd1e6;
+}
+.hero_part{
+       font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 40px;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+       display: flex;
+       justify-self: center;
+}
+.img_con2{
+      position: absolute;
+      padding-left: 800px;
+}
+.comps{
+      height: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+}
+
+.logo2{
+      opacity: 50%;
+      color:var(--ark);
+      transition:0.5s;;
+}
+.logo2:hover{
+       color: var(--dark);
+      opacity: 100%;
+}
+.chilli{
+display: flex;
+justify-self: center;
+}
+.learn{
+        font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+      font-size: 50px;
+}
+.hero2{
+      padding-top: 200px;
+      display: flex;
+      justify-self: center;
+}
+.hero22{
+      max-height: auto;
+      max-width: auto;
+      width: auto;
+      border: 3px ridge;
+      border-color: #cdcdfd;
+      border-radius: 30px;
+      display: flex;
+      flex-direction:row;
+      gap: 100px;
+      justify-content: space-between;
+      
+}
+.hero23{
+      padding-right: 50px;
+      padding-bottom: 50px;
+      max-height: auto;
+      max-width: auto;
+      width: auto;
+      border: 3px ridge;
+      border-color: #cdcdfd;
+      border-radius: 30px;
+      display: flex;
+      flex-direction:row;
+      gap: 100px;
+      justify-content: space-between;
+      
+}
+.party{
+      width: 720px;
+      height: 520px;
+}
+.paraf{
+      font-family: "Vast Shadow", serif;
+      letter-spacing: 0.1px;
+      font-weight: 200;
+      font-style: normal;
+      font-size: x-large;
+      max-width: 700px;
+}
+.hero2_con{
+      padding-top: 180px;
+      max-height: fit-content;
+      max-width: 600px;
+      margin-left: 60px;
+      font-family: "Boldonse", system-ui;
+      font-size: 30px;
+      font-weight: 400;
+      font-style: normal;
+}
+.dest{
+        font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+      font-size: 40px;
+      position: absolute;
+      padding-bottom: 10px;
+      padding-top: 50px;
+      display: flex;
+      justify-self: center;
+}   
+.plans{
+      color: #ffffff;
+      position:relative;
+      padding-top: 600px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 30px;
+      justify-items: center;
+      align-items: start;
+      font-family: "Bungee Inline", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+}
+.plan1{
+      opacity: 80%;
+      border: 1px solid;
+      border-radius: 28px;
+      border: #88e6f5;
+      background-color: #88e6f5;
+      width: fit-content;
+      height: fit-content;
+      font-size: 30px;
+      position: relative;
+      top: -400px;
+      text-align: center;
+      transition: 0.5s;
+}
+.plan2{
+      opacity: 80%;
+      border: 1px solid;
+      border-radius: 30px;
+      border: #f5a188;
+      background-color: #f5a188;
+      width: fit-content;
+      height: fit-content;
+      font-size: 30px;
+      position: relative;
+      top: -400px;
+      text-align: center;
+      transition: 0.5s;
+}
+.plan3{
+      opacity: 80%;
+      border: 1px solid;
+      border-radius: 30px;
+      border: #f5d57d;
+      background-color: #f5d57d;
+      width: fit-content;
+      height: fit-content;
+      font-size: 30px;
+      position: relative;
+      top: -400px;
+      text-align: center;
+      transition: 0.5s;
+}
+.plan1:hover{
+      opacity: 120%;
+      transform: scale(1.1);
+}
+.plan2:hover{
+      opacity: 120%;
+      transform: scale(1.1);
+}
+.plan3:hover{
+      opacity: 120%;
+      transform: scale(1.1);
+}
+.ol_c{
+      gap: 50px;
+}
+.terms{
+      position: absolute;
+      padding-top: -909px;
+}
+.term2{
+      justify-self: center;
+}
+.term3{
+      justify-self: center;
+      align-self: center;
+}
+.secret{
+      font-weight: 100;
+}
+.congrats{
+      opacity: 0%;
+}
+
